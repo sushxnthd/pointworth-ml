@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pointworth-ml"
+version = "0.1.0"
+description = "Exact kNN-Shapley data valuation for finding harmful or low-value training examples."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Sushanth Dasari"}]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/sushxnthd/pointworth-ml"
+Demo = "https://sushxnthd.github.io/pointworth-ml/"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+pointworth = "pointworth.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

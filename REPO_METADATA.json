@@ -1,0 +1,12 @@
+{
+  "description": "Exact kNN-Shapley data valuation for finding harmful or low-value training examples.",
+  "topics": [
+    "machine-learning",
+    "data-valuation",
+    "shapley-value",
+    "knn",
+    "data-quality",
+    "ml-data"
+  ],
+  "homepage": "https://sushxnthd.github.io/pointworth-ml/"
+}

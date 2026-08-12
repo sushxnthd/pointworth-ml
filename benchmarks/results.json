@@ -1,0 +1,9 @@
+{
+  "train_points": 220,
+  "corrupted": 24,
+  "bottom_k": 40,
+  "corrupted_in_bottom": 24,
+  "precision_at_40": 0.6,
+  "mean_corrupt_value": -0.008664,
+  "mean_clean_value": 0.005575
+}
